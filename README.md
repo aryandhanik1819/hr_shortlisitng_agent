@@ -250,9 +250,9 @@ Through this project, the following concepts were implemented:
 
 # Author
 
-Kshitisha Negi
+Aryan Singh Dhanik
 
-Final Year AI/ML Student
+
 
 ---
 
